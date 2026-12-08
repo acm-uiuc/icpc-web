@@ -23,6 +23,8 @@ Past members of the UIUC ICPC community have pursued careers in software enginee
 
 **Ethan Luo**: Regionals Team, IPL contributor ([codeforces](https://codeforces.com/profile/apgpsoop), [linkedin](https://www.linkedin.com/in/eluo5/))
 
+**Eddie Ouyang**: Officer
+
 
 ## Previous
 
